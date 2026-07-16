@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-youtube-transcript-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Get YouTube transcripts as JSON, SRT, or VTT with the Apify YouTube transcript API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-youtube-transcript-api",
+      "source": "./apify-youtube-transcript-api",
+      "skills": "./",
+      "description": "Get YouTube transcripts as structured JSON with a hosted youtube transcript api. One row per video with full text, timestamped snippets, language metadata, title, channel, and view count; supports Shorts, translation, SRT and VTT.",
+      "keywords": ["apify", "youtube", "youtube-transcript", "transcript", "subtitles", "captions", "api", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
